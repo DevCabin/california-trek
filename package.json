@@ -1,0 +1,13 @@
+{
+  "name": "california-trek",
+  "version": "1.0.0",
+  "private": true,
+  "description": "California Trek - a first-person 3D voxel covered-wagon game from Fort Memphis to California.",
+  "scripts": {
+    "dev": "serve -l 3000 --no-clipboard .",
+    "start": "serve -l 3000 --no-clipboard ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
